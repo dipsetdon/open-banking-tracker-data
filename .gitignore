@@ -68,3 +68,4 @@ typings/
 .cursor/
 scraped-data
 scrapers/yaxi_connection_ids.json
+clean cache
